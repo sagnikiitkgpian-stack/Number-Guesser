@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="game">
+            <div class="header">
+                <div class="line1">
+                </div>
+                <div class="line2">
+                </div>
+            </div>
+            <input type="text" id = "guessHere" maxlength="2" oninput="this.value = this.value.replace(/\D/g, '')">
+            <button class="guessButton">  </button>
+            <div class="description">
+                <div class="status">
+                </div>
+                <div class="number">
+                    No. of Guesses: 
+                    <span class="statusCount">
+                    </span>
+                </div>
+                <div class="guessedNo">
+                    Guessed numbers are: 
+                    <span class="guesses">
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
